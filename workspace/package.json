@@ -1,0 +1,13 @@
+{
+  "description": "Lambda-style signed, idempotent order webhook (starter workspace)",
+  "engines": {
+    "node": ">=18"
+  },
+  "name": "serverless-order-webhook",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
